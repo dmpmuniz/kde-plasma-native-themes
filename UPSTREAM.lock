@@ -1,0 +1,9 @@
+REF=Plasma/6.8
+BREEZE_URL=https://invent.kde.org/plasma/breeze.git
+BREEZE_SHA=ad49e908c698cbd9dd65170bb5dc631b01af6dba
+OXYGEN_URL=https://invent.kde.org/plasma/oxygen.git
+OXYGEN_SHA=349ec723da96cc51530d9b70836f31657c022ee6
+LIBPLASMA_URL=https://invent.kde.org/plasma/libplasma.git
+LIBPLASMA_SHA=fc504bdc51cc9073fe652e3b308ddd8b69735c51
+PLASMA_WORKSPACE_URL=https://invent.kde.org/plasma/plasma-workspace.git
+PLASMA_WORKSPACE_SHA=abed0f1a110b5c56070fd82173de1e4b162e3194
