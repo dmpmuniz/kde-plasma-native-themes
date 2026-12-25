@@ -1,0 +1,8 @@
+[Wallpaper]
+defaultWallpaperTheme=GreybirdXfce
+defaultFileSuffix=.png
+defaultWidth=2560
+defaultHeight=1600
+
+[AdaptiveTransparency]
+enabled=false

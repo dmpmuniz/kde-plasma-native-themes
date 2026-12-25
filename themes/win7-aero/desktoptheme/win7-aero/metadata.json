@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "kde-artists@kde.org",
+                "Name": "The Oxygen Project"
+            }
+        ],
+        "Category": "",
+        "Description": "Native Plasma 6 Windows 7 Aero theme (Oxygen/Air Aero blue glass, no Kvantum)",
+        "EnabledByDefault": true,
+        "Id": "win7-aero",
+        "License": "GPL",
+        "Name": "Windows 7 Aero",
+        "Version": "1.0",
+        "Website": "https://plasma.kde.org"
+    },
+    "X-Plasma-API": "5.0"
+}

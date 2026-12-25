@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "kde-artists@kde.org",
+                "Name": "KDE Visual Design Group"
+            }
+        ],
+        "Category": "",
+        "Description": "Native Plasma 6 Greybird Light theme (Xubuntu palette over Breeze)",
+        "EnabledByDefault": true,
+        "Id": "greybird",
+        "License": "LGPL",
+        "Name": "Greybird",
+        "Version": "1.0",
+        "Website": "https://www.kde.org/"
+    },
+    "X-Plasma-API": "5.0"
+}

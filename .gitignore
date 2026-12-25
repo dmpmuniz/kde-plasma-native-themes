@@ -1,0 +1,9 @@
+build/
+*/build/
+.cache/
+*.swp
+*~
+.DS_Store
+Captura_de_tela_*.png
+Screenshot_*.png
+*.bak

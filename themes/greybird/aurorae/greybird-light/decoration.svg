@@ -1,0 +1,273 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="390" viewBox="0 0 80 390">
+  <defs>
+    <linearGradient id="grad-act" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dadada"/>
+      <stop offset="1" stop-color="#c6c6c6"/>
+    </linearGradient>
+    <linearGradient id="grad-inact" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d6d6d6"/>
+      <stop offset="1" stop-color="#cecece"/>
+    </linearGradient>
+    <linearGradient id="sh-top-act" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.22"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.07"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sh-bot-act" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.30"/><stop offset="0.35" stop-color="#000000" stop-opacity="0.12"/><stop offset="0.72" stop-color="#000000" stop-opacity="0.03"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sh-left-act" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.24"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.07"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sh-right-act" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.24"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.07"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sh-tl-act" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(14,10) scale(14,10)">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.22"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.07"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sh-bl-act" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(14,2) scale(14,18)">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.28"/><stop offset="0.40" stop-color="#000000" stop-opacity="0.10"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="sh-top-inact" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.12"/><stop offset="0.5" stop-color="#000000" stop-opacity="0.03"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sh-bot-inact" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.16"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.05"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sh-left-inact" x1="1" y1="0" x2="0" y2="0">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.13"/><stop offset="0.5" stop-color="#000000" stop-opacity="0.03"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sh-right-inact" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.13"/><stop offset="0.5" stop-color="#000000" stop-opacity="0.03"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="sh-tl-inact" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(14,10) scale(14,10)">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.12"/><stop offset="0.5" stop-color="#000000" stop-opacity="0.03"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sh-bl-inact" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(14,2) scale(14,18)">
+      <stop offset="0" stop-color="#000000" stop-opacity="0.15"/><stop offset="0.45" stop-color="#000000" stop-opacity="0.04"/><stop offset="1" stop-color="#000000" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <g id="decoration-center" transform="translate(16,38)">
+    <rect x="0" y="0" width="40" height="24" fill="#cecece"/>
+  </g>
+  <g id="decoration-top" transform="translate(16,0)">
+    <rect x="0" y="0" width="40" height="10" fill="url(#sh-top-act)"/>
+    <rect x="0" y="10" width="40" height="1" fill="#8e8e8e"/>
+    <rect x="0" y="11" width="40" height="26" fill="url(#grad-act)"/>
+    <rect x="0" y="11" width="40" height="1" fill="#ffffff" fill-opacity="0.85"/>
+    <rect x="0" y="37" width="40" height="1" fill="#b8b8b8"/>
+  </g>
+  <g id="decoration-bottom" transform="translate(16,62)">
+    <rect x="0" y="0" width="40" height="1" fill="#cecece"/>
+    <rect x="0" y="1" width="40" height="1" fill="#8e8e8e"/>
+    <rect x="0" y="2" width="40" height="18" fill="url(#sh-bot-act)"/>
+  </g>
+  <g id="decoration-left" transform="translate(0,38)">
+    <rect x="0" y="0" width="14" height="24" fill="url(#sh-left-act)"/>
+    <rect x="14" y="0" width="1" height="24" fill="#8e8e8e"/>
+    <rect x="15" y="0" width="1" height="24" fill="#cecece"/>
+  </g>
+  <g id="decoration-right" transform="translate(56,38)">
+    <rect x="0" y="0" width="1" height="24" fill="#cecece"/>
+    <rect x="1" y="0" width="1" height="24" fill="#8e8e8e"/>
+    <rect x="2" y="0" width="14" height="24" fill="url(#sh-right-act)"/>
+  </g>
+  <g id="decoration-topleft" transform="translate(0,0)">
+    <rect x="0" y="0" width="14" height="10" fill="url(#sh-tl-act)"/>
+    <rect x="14" y="0" width="2" height="10" fill="url(#sh-top-act)"/>
+    <rect x="0" y="10" width="14" height="28" fill="url(#sh-left-act)"/>
+    <path d="M 14,38 L 14,13 Q 14,10 16,10 L 16,38 Z" fill="#8e8e8e"/>
+    <path d="M 15,38 L 15,13 Q 15,11 16,11 L 16,37 L 15,37 Z" fill="url(#grad-act)"/>
+    <rect x="15" y="11" width="1" height="1" fill="#ffffff" fill-opacity="0.85"/>
+    <rect x="15" y="37" width="1" height="1" fill="#b8b8b8"/>
+  </g>
+  <g id="decoration-topright" transform="translate(56,0)">
+    <g transform="translate(16,0) scale(-1,1)">
+      <rect x="0" y="0" width="14" height="10" fill="url(#sh-tl-act)"/>
+      <rect x="14" y="0" width="2" height="10" fill="url(#sh-top-act)"/>
+      <rect x="0" y="10" width="14" height="28" fill="url(#sh-left-act)"/>
+      <path d="M 14,38 L 14,13 Q 14,10 16,10 L 16,38 Z" fill="#8e8e8e"/>
+      <path d="M 15,38 L 15,13 Q 15,11 16,11 L 16,37 L 15,37 Z" fill="url(#grad-act)"/>
+      <rect x="15" y="11" width="1" height="1" fill="#ffffff" fill-opacity="0.85"/>
+      <rect x="15" y="37" width="1" height="1" fill="#b8b8b8"/>
+    </g>
+  </g>
+  <g id="decoration-bottomleft" transform="translate(0,62)">
+    <rect x="0" y="0" width="14" height="2" fill="url(#sh-left-act)"/>
+    <rect x="0" y="2" width="14" height="18" fill="url(#sh-bl-act)"/>
+    <rect x="14" y="2" width="2" height="18" fill="url(#sh-bot-act)"/>
+    <path d="M 14,0 L 14,1 Q 14,2 16,2 L 16,0 Z" fill="#8e8e8e"/>
+    <rect x="15" y="0" width="1" height="1" fill="#cecece"/>
+  </g>
+  <g id="decoration-bottomright" transform="translate(56,62)">
+    <g transform="translate(16,0) scale(-1,1)">
+      <rect x="0" y="0" width="14" height="2" fill="url(#sh-left-act)"/>
+      <rect x="0" y="2" width="14" height="18" fill="url(#sh-bl-act)"/>
+      <rect x="14" y="2" width="2" height="18" fill="url(#sh-bot-act)"/>
+      <path d="M 14,0 L 14,1 Q 14,2 16,2 L 16,0 Z" fill="#8e8e8e"/>
+      <rect x="15" y="0" width="1" height="1" fill="#cecece"/>
+    </g>
+  </g>
+
+  <g id="decoration-inactive-center" transform="translate(16,129)">
+    <rect x="0" y="0" width="40" height="24" fill="#cecece"/>
+  </g>
+  <g id="decoration-inactive-top" transform="translate(16,91)">
+    <rect x="0" y="0" width="40" height="10" fill="url(#sh-top-inact)"/>
+    <rect x="0" y="10" width="40" height="1" fill="#a8a8a8"/>
+    <rect x="0" y="11" width="40" height="26" fill="url(#grad-inact)"/>
+    <rect x="0" y="11" width="40" height="1" fill="#ffffff" fill-opacity="0.55"/>
+    <rect x="0" y="37" width="40" height="1" fill="#c2c2c2"/>
+  </g>
+  <g id="decoration-inactive-bottom" transform="translate(16,153)">
+    <rect x="0" y="0" width="40" height="1" fill="#cecece"/>
+    <rect x="0" y="1" width="40" height="1" fill="#a8a8a8"/>
+    <rect x="0" y="2" width="40" height="18" fill="url(#sh-bot-inact)"/>
+  </g>
+  <g id="decoration-inactive-left" transform="translate(0,129)">
+    <rect x="0" y="0" width="14" height="24" fill="url(#sh-left-inact)"/>
+    <rect x="14" y="0" width="1" height="24" fill="#a8a8a8"/>
+    <rect x="15" y="0" width="1" height="24" fill="#cecece"/>
+  </g>
+  <g id="decoration-inactive-right" transform="translate(56,129)">
+    <rect x="0" y="0" width="1" height="24" fill="#cecece"/>
+    <rect x="1" y="0" width="1" height="24" fill="#a8a8a8"/>
+    <rect x="2" y="0" width="14" height="24" fill="url(#sh-right-inact)"/>
+  </g>
+  <g id="decoration-inactive-topleft" transform="translate(0,91)">
+    <rect x="0" y="0" width="14" height="10" fill="url(#sh-tl-inact)"/>
+    <rect x="14" y="0" width="2" height="10" fill="url(#sh-top-inact)"/>
+    <rect x="0" y="10" width="14" height="28" fill="url(#sh-left-inact)"/>
+    <path d="M 14,38 L 14,13 Q 14,10 16,10 L 16,38 Z" fill="#a8a8a8"/>
+    <path d="M 15,38 L 15,13 Q 15,11 16,11 L 16,37 L 15,37 Z" fill="url(#grad-inact)"/>
+    <rect x="15" y="11" width="1" height="1" fill="#ffffff" fill-opacity="0.55"/>
+    <rect x="15" y="37" width="1" height="1" fill="#c2c2c2"/>
+  </g>
+  <g id="decoration-inactive-topright" transform="translate(56,91)">
+    <g transform="translate(16,0) scale(-1,1)">
+      <rect x="0" y="0" width="14" height="10" fill="url(#sh-tl-inact)"/>
+      <rect x="14" y="0" width="2" height="10" fill="url(#sh-top-inact)"/>
+      <rect x="0" y="10" width="14" height="28" fill="url(#sh-left-inact)"/>
+      <path d="M 14,38 L 14,13 Q 14,10 16,10 L 16,38 Z" fill="#a8a8a8"/>
+      <path d="M 15,38 L 15,13 Q 15,11 16,11 L 16,37 L 15,37 Z" fill="url(#grad-inact)"/>
+      <rect x="15" y="11" width="1" height="1" fill="#ffffff" fill-opacity="0.55"/>
+      <rect x="15" y="37" width="1" height="1" fill="#c2c2c2"/>
+    </g>
+  </g>
+  <g id="decoration-inactive-bottomleft" transform="translate(0,153)">
+    <rect x="0" y="0" width="14" height="2" fill="url(#sh-left-inact)"/>
+    <rect x="0" y="2" width="14" height="18" fill="url(#sh-bl-inact)"/>
+    <rect x="14" y="2" width="2" height="18" fill="url(#sh-bot-inact)"/>
+    <path d="M 14,0 L 14,1 Q 14,2 16,2 L 16,0 Z" fill="#a8a8a8"/>
+    <rect x="15" y="0" width="1" height="1" fill="#cecece"/>
+  </g>
+  <g id="decoration-inactive-bottomright" transform="translate(56,153)">
+    <g transform="translate(16,0) scale(-1,1)">
+      <rect x="0" y="0" width="14" height="2" fill="url(#sh-left-inact)"/>
+      <rect x="0" y="2" width="14" height="18" fill="url(#sh-bl-inact)"/>
+      <rect x="14" y="2" width="2" height="18" fill="url(#sh-bot-inact)"/>
+      <path d="M 14,0 L 14,1 Q 14,2 16,2 L 16,0 Z" fill="#a8a8a8"/>
+      <rect x="15" y="0" width="1" height="1" fill="#cecece"/>
+    </g>
+  </g>
+
+  <g id="decoration-maximized-center" transform="translate(20,206)">
+    <rect x="0" y="0" width="40" height="24" fill="#cecece"/>
+  </g>
+  <g id="decoration-maximized-top" transform="translate(20,178)">
+    <rect x="0" y="0" width="40" height="27" fill="url(#grad-act)"/>
+    <rect x="0" y="0" width="40" height="1" fill="#ffffff" fill-opacity="0.85"/>
+    <rect x="0" y="27" width="40" height="1" fill="#b8b8b8"/>
+  </g>
+  <g id="decoration-maximized-bottom" transform="translate(20,230)">
+    <rect x="0" y="0" width="40" height="1" fill="#8e8e8e" fill-opacity="0"/>
+  </g>
+  <g id="decoration-maximized-left" transform="translate(19,206)">
+    <rect x="0" y="0" width="1" height="24" fill="#8e8e8e" fill-opacity="0"/>
+  </g>
+  <g id="decoration-maximized-right" transform="translate(60,206)">
+    <rect x="0" y="0" width="1" height="24" fill="#8e8e8e" fill-opacity="0"/>
+  </g>
+  <g id="decoration-maximized-topleft" transform="translate(19,178)">
+    <rect x="0" y="0" width="1" height="27" fill="url(#grad-act)"/>
+    <rect x="0" y="0" width="1" height="1" fill="#ffffff" fill-opacity="0.85"/>
+    <rect x="0" y="27" width="1" height="1" fill="#b8b8b8"/>
+  </g>
+  <g id="decoration-maximized-topright" transform="translate(60,178)">
+    <rect x="0" y="0" width="1" height="27" fill="url(#grad-act)"/>
+    <rect x="0" y="0" width="1" height="1" fill="#ffffff" fill-opacity="0.85"/>
+    <rect x="0" y="27" width="1" height="1" fill="#b8b8b8"/>
+  </g>
+  <g id="decoration-maximized-bottomleft" transform="translate(19,230)">
+    <rect x="0" y="0" width="1" height="1" fill="#8e8e8e" fill-opacity="0"/>
+  </g>
+  <g id="decoration-maximized-bottomright" transform="translate(60,230)">
+    <rect x="0" y="0" width="1" height="1" fill="#8e8e8e" fill-opacity="0"/>
+  </g>
+
+  <g id="decoration-maximized-inactive-center" transform="translate(20,263)">
+    <rect x="0" y="0" width="40" height="24" fill="#cecece"/>
+  </g>
+  <g id="decoration-maximized-inactive-top" transform="translate(20,235)">
+    <rect x="0" y="0" width="40" height="27" fill="url(#grad-inact)"/>
+    <rect x="0" y="0" width="40" height="1" fill="#ffffff" fill-opacity="0.55"/>
+    <rect x="0" y="27" width="40" height="1" fill="#c2c2c2"/>
+  </g>
+  <g id="decoration-maximized-inactive-bottom" transform="translate(20,287)">
+    <rect x="0" y="0" width="40" height="1" fill="#a8a8a8" fill-opacity="0"/>
+  </g>
+  <g id="decoration-maximized-inactive-left" transform="translate(19,263)">
+    <rect x="0" y="0" width="1" height="24" fill="#a8a8a8" fill-opacity="0"/>
+  </g>
+  <g id="decoration-maximized-inactive-right" transform="translate(60,263)">
+    <rect x="0" y="0" width="1" height="24" fill="#a8a8a8" fill-opacity="0"/>
+  </g>
+  <g id="decoration-maximized-inactive-topleft" transform="translate(19,235)">
+    <rect x="0" y="0" width="1" height="27" fill="url(#grad-inact)"/>
+    <rect x="0" y="0" width="1" height="1" fill="#ffffff" fill-opacity="0.55"/>
+    <rect x="0" y="27" width="1" height="1" fill="#c2c2c2"/>
+  </g>
+  <g id="decoration-maximized-inactive-topright" transform="translate(60,235)">
+    <rect x="0" y="0" width="1" height="27" fill="url(#grad-inact)"/>
+    <rect x="0" y="0" width="1" height="1" fill="#ffffff" fill-opacity="0.55"/>
+    <rect x="0" y="27" width="1" height="1" fill="#c2c2c2"/>
+  </g>
+  <g id="decoration-maximized-inactive-bottomleft" transform="translate(19,287)">
+    <rect x="0" y="0" width="1" height="1" fill="#a8a8a8" fill-opacity="0"/>
+  </g>
+  <g id="decoration-maximized-inactive-bottomright" transform="translate(60,287)">
+    <rect x="0" y="0" width="1" height="1" fill="#a8a8a8" fill-opacity="0"/>
+  </g>
+
+  <g id="mask-center" transform="translate(16,328)">
+    <rect x="0" y="0" width="40" height="24" fill="#000000"/>
+  </g>
+  <g id="mask-top" transform="translate(16,290)">
+    <rect x="0" y="10" width="40" height="28" fill="#000000"/>
+  </g>
+  <g id="mask-bottom" transform="translate(16,352)">
+    <rect x="0" y="0" width="40" height="2" fill="#000000"/>
+  </g>
+  <g id="mask-left" transform="translate(0,328)">
+    <rect x="14" y="0" width="2" height="24" fill="#000000"/>
+  </g>
+  <g id="mask-right" transform="translate(56,328)">
+    <rect x="0" y="0" width="2" height="24" fill="#000000"/>
+  </g>
+  <g id="mask-topleft" transform="translate(0,290)">
+    <path d="M 14,38 L 14,13 Q 14,10 16,10 L 16,38 Z" fill="#000000"/>
+  </g>
+  <g id="mask-topright" transform="translate(56,290)">
+    <g transform="translate(16,0) scale(-1,1)">
+      <path d="M 14,38 L 14,13 Q 14,10 16,10 L 16,38 Z" fill="#000000"/>
+    </g>
+  </g>
+  <g id="mask-bottomleft" transform="translate(0,352)">
+    <path d="M 14,0 L 14,1 Q 14,2 16,2 L 16,0 Z" fill="#000000"/>
+  </g>
+  <g id="mask-bottomright" transform="translate(56,352)">
+    <g transform="translate(16,0) scale(-1,1)">
+      <path d="M 14,0 L 14,1 Q 14,2 16,2 L 16,0 Z" fill="#000000"/>
+    </g>
+  </g>
+</svg>

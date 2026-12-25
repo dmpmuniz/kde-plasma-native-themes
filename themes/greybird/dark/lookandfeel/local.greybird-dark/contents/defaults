@@ -1,0 +1,33 @@
+[kdeglobals][KDE]
+widgetStyle=Breeze
+
+[kdeglobals][General]
+ColorScheme=greybird-dark
+font=Noto Sans,9,-1,5,50,0,0,0,0,0
+menuFont=Noto Sans,9,-1,5,50,0,0,0,0,0
+toolBarFont=Noto Sans,9,-1,5,50,0,0,0,0,0
+smallestReadableFont=Noto Sans,8,-1,5,50,0,0,0,0,0
+
+[kdeglobals][WM]
+activeFont=Noto Sans,9,-1,5,75,0,0,0,0,0
+
+[kdeglobals][Icons]
+Theme=breeze-dark
+
+[plasmarc][Theme]
+name=greybird-dark
+
+[Wallpaper]
+Image=GreybirdXfce
+
+[kcminputrc][Mouse]
+cursorTheme=breeze_cursors
+
+[kwinrc][org.kde.kdecoration2]
+BorderSize=Tiny
+BorderSizeAuto=false
+library=org.kde.kwin.aurorae.v2
+theme=__aurorae__svg__greybird-dark
+
+[ksplashrc][KSplash]
+Theme=org.kde.breeze.desktop

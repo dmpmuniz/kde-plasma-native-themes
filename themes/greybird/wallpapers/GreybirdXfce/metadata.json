@@ -1,0 +1,12 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Pasi Lallinaho (Xubuntu)"
+            }
+        ],
+        "Id": "GreybirdXfce",
+        "License": "CC-BY-SA-3.0",
+        "Name": "Greybird Xfce"
+    }
+}
