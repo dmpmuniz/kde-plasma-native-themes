@@ -10,9 +10,7 @@ hard_constraints:
   - strict-theme-isolation
 themes:
   - greybird
-  - dark-air
-  - win7-aero
-  - win95
+  - air-dark
 license: "GPL-2.0-or-later"
 ---
 

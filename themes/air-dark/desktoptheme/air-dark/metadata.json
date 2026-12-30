@@ -1,0 +1,19 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Email": "kde-artists@kde.org",
+                "Name": "The Oxygen Project"
+            }
+        ],
+        "Category": "",
+        "Description": "Dark frosted-glass variant of KDE Air (neutral dark glass)",
+        "EnabledByDefault": true,
+        "Id": "air-dark",
+        "License": "GPL",
+        "Name": "Air Dark",
+        "Version": "1.0",
+        "Website": "https://plasma.kde.org"
+    },
+    "X-Plasma-API": "5.0"
+}

@@ -29,9 +29,7 @@ scripts/
   check.sh               Syntax, installer parity, metadata, SVG, Aurorae, WCAG, frontmatter checks
 themes/
   greybird/              Multi-variant (light/, dark/) + aurorae/ + wallpapers/ + install.sh
-  dark-air/              Single-variant Air dark theme + install.sh
-  win7-aero/             Single-variant Windows 7 Aero approximation + install.sh
-  win95/                 Single-variant Windows 95 Classic theme + install.sh
+  air-dark/              Single-variant Air Dark theme + install.sh
 ```
 
 Each folder under `themes/` is self-contained and has its own `AGENTS.md` and `install.sh`.
@@ -40,10 +38,8 @@ Each folder under `themes/` is self-contained and has its own `AGENTS.md` and `i
 
 | Theme | Status | Native Base | Summary | Installer |
 | --- | --- | --- | --- | --- |
-| `greybird` | Refined (`light`, `dark`) | `Breeze` + Aurorae v2 | Uniform-polarity Light and graphite Dark palettes, `widgetStyle=Breeze`, `Noto Sans 9pt`, 1:1 Aurorae v2 borders (`BorderSize=Tiny`), 9 Breeze-derived SVGs (opaque panels, no floating side seams, Xfce-style taskbar), `GreybirdXfce` wallpaper package | `./themes/greybird/install.sh [--only light\|dark]` |
-| `dark-air` | Draft | `air` (Oxygen) | Cool slate-blue smoked glass palette + 50 edited SVGs; needs `contents/colors` sync and real-session review | `./themes/dark-air/install.sh` |
-| `win7-aero` | Draft | `air` (Oxygen) | Light blue Aero-inspired glass palette + 50 edited SVGs; needs `contents/colors` sync and real-session review | `./themes/win7-aero/install.sh` |
-| `win95` | Draft | `breeze-light` + `widgetStyle=Windows` | Classic `#c0c0c0` / `#000080` palette using Qt 6 native `Windows` widget style (0 custom SVGs); needs `contents/colors` sync and beveled Aurorae v2 borders | `./themes/win95/install.sh` |
+| `greybird` | Refined (`light`, `dark`) | `Breeze` + Aurorae v2 | Uniform-polarity Light and graphite Dark palettes (WCAG AA+ across all roles), `widgetStyle=Breeze`, `Noto Sans 9pt`, 1:1 Aurorae v2 borders (`BorderSize=Tiny`), 9 Breeze-derived SVGs, `GreybirdXfce` wallpaper, and Global Theme previews | `./themes/greybird/install.sh [--only light\|dark]` |
+| `air-dark` | Refined | `air` (Oxygen) | Cool slate-blue frosted glass palette (WCAG AA+ across all foreground roles), 47 refined SVGs + Plasma 6.8 widget states, `contents/colors`, and Global Theme previews | `./themes/air-dark/install.sh` |
 
 ## Install & Apply
 
@@ -52,9 +48,7 @@ Each installer defaults to `${XDG_DATA_HOME:-$HOME/.local/share}` and accepts `-
 ```bash
 ./themes/greybird/install.sh              # installs light + dark + shared aurorae & wallpaper
 ./themes/greybird/install.sh --only dark  # installs dark + shared aurorae & wallpaper
-./themes/dark-air/install.sh
-./themes/win7-aero/install.sh
-./themes/win95/install.sh
+./themes/air-dark/install.sh
 ```
 
 When reinstalling under the same theme ID, clear Plasma's SVG cache first so `plasmashell` does not serve stale artwork:
@@ -93,7 +87,7 @@ plasma-apply-wallpaperimage "${XDG_DATA_HOME:-$HOME/.local/share}/wallpapers/Gre
 
 - [AGENTS.md](AGENTS.md) — monorepo isolation rules and workflow constraints for LLMs
 - [docs/KDE-PLASMA-6-THEMING.md](docs/KDE-PLASMA-6-THEMING.md) — Plasma 6.8 and Qt 6 theming notes, official KDE references, and verified host pitfalls
-- Per-theme LLM guides: [greybird](themes/greybird/AGENTS.md), [dark-air](themes/dark-air/AGENTS.md), [win7-aero](themes/win7-aero/AGENTS.md), [win95](themes/win95/AGENTS.md)
+- Per-theme LLM guides: [greybird](themes/greybird/AGENTS.md), [air-dark](themes/air-dark/AGENTS.md)
 
 ## License & Credits
 
@@ -101,4 +95,3 @@ plasma-apply-wallpaperimage "${XDG_DATA_HOME:-$HOME/.local/share}/wallpapers/Gre
 - Official KDE upstream mirror in `base/`: KDE Breeze, Oxygen, `libplasma`, and `plasma-workspace` (licenses preserved inside `base/*/LICENSES/`).
 - `greybird` visual reference: [shimmerproject/Greybird](https://github.com/shimmerproject/Greybird) and [Xubuntu/xubuntu-artwork](https://github.com/Xubuntu/xubuntu-artwork).
 - `GreybirdXfce` wallpaper (`themes/greybird/wallpapers/GreybirdXfce/`): derived from `xubuntu-xenial.png` by Pasi Lallinaho (Xubuntu), licensed under `CC-BY-SA-3.0`.
-- `win95` visual reference: [grassmunk/Chicago95](https://github.com/grassmunk/Chicago95) (colors/proportions reference only; no GTK or Kvantum assets copied).

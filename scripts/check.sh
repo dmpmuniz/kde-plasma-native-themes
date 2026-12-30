@@ -220,8 +220,19 @@ def check_unit(unit_dir, label):
             lnf_dir = os.path.join(lnf_root, lnf_id)
             if not os.path.isdir(lnf_dir):
                 continue
-            for bad in ("contents/splash", "contents/previews"):
-                assert not os.path.exists(os.path.join(lnf_dir, bad)), f"{label}: unexpected {bad}"
+            assert not os.path.exists(os.path.join(lnf_dir, "contents/splash")), f"{label}: unexpected contents/splash"
+            prev_png = os.path.join(lnf_dir, "contents/previews/preview.png")
+            prev_jpg = os.path.join(lnf_dir, "contents/previews/fullscreenpreview.jpg")
+            assert os.path.isfile(prev_png), f"{label}: missing contents/previews/preview.png"
+            assert os.path.isfile(prev_jpg), f"{label}: missing contents/previews/fullscreenpreview.jpg"
+            prev_bytes = open(prev_png, "rb").read()
+            full_bytes = open(prev_jpg, "rb").read()
+            assert prev_bytes.startswith(b"\x89PNG\r\n\x1a\n"), f"{prev_png}: not a valid PNG"
+            assert full_bytes.startswith(b"\xff\xd8\xff"), f"{prev_jpg}: not a valid JPEG"
+            for up_prev in glob.glob(os.path.join(repo_root, "base", "*", "lookandfeel", "*", "contents", "previews", "preview.png")):
+                assert prev_bytes != open(up_prev, "rb").read(), f"{prev_png}: identical to upstream {up_prev}"
+            for up_full in glob.glob(os.path.join(repo_root, "base", "*", "lookandfeel", "*", "contents", "previews", "fullscreenpreview.jpg")):
+                assert full_bytes != open(up_full, "rb").read(), f"{prev_jpg}: identical to upstream {up_full}"
             if not label.startswith("greybird"):
                 assert not os.path.exists(os.path.join(lnf_dir, "contents/layouts")), f"{label}: unexpected contents/layouts"
             meta_path = os.path.join(lnf_dir, "metadata.json")
@@ -241,9 +252,9 @@ def check_unit(unit_dir, label):
             assert defaults["[plasmarc][Theme]"]["name"] in dt_ids, f"{label}: plasmarc name mismatch"
             assert defaults["[kdeglobals][KDE]"].get("widgetStyle"), f"{label}: missing widgetStyle"
             lnf_colors = os.path.join(lnf_dir, "contents", "colors")
-            if os.path.isfile(lnf_colors):
-                cs_file = os.path.join(cs_root, f"{cs_name}.colors")
-                assert open(lnf_colors, "rb").read() == open(cs_file, "rb").read(), f"{lnf_colors}: out of sync with {cs_file}"
+            cs_file = os.path.join(cs_root, f"{cs_name}.colors")
+            assert os.path.isfile(lnf_colors), f"{label}: missing lookandfeel contents/colors"
+            assert open(lnf_colors, "rb").read() == open(cs_file, "rb").read(), f"{lnf_colors}: out of sync with {cs_file}"
             for sec, kv in defaults.items():
                 for k, v in kv.items():
                     if k.lower().endswith("font"):
@@ -314,11 +325,15 @@ trap cleanup EXIT
 for name in "${THEMES[@]}"; do
   "$THEMES_DIR/$name/install.sh" --prefix "$TMP_DIR" >/dev/null
 done
-test -f "$TMP_DIR/color-schemes/dark-air.colors"
+test -f "$TMP_DIR/color-schemes/air-dark.colors"
 test -f "$TMP_DIR/color-schemes/greybird.colors"
 test -f "$TMP_DIR/color-schemes/greybird-dark.colors"
-test -f "$TMP_DIR/color-schemes/win95.colors"
-test -f "$TMP_DIR/color-schemes/win7-aero.colors"
+test -f "$TMP_DIR/plasma/look-and-feel/local.air-dark/contents/previews/preview.png"
+test -f "$TMP_DIR/plasma/look-and-feel/local.air-dark/contents/previews/fullscreenpreview.jpg"
+test -f "$TMP_DIR/plasma/look-and-feel/local.greybird/contents/previews/preview.png"
+test -f "$TMP_DIR/plasma/look-and-feel/local.greybird/contents/previews/fullscreenpreview.jpg"
+test -f "$TMP_DIR/plasma/look-and-feel/local.greybird-dark/contents/previews/preview.png"
+test -f "$TMP_DIR/plasma/look-and-feel/local.greybird-dark/contents/previews/fullscreenpreview.jpg"
 test -f "$TMP_DIR/aurorae/themes/greybird-light/metadata.desktop"
 test -f "$TMP_DIR/aurorae/themes/greybird-dark/metadata.desktop"
 test -f "$TMP_DIR/wallpapers/GreybirdXfce/metadata.json"
